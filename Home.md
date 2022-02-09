@@ -1,3 +1,5 @@
+## Installation (beta version)
+
 Currently we rewrote the extension, and it's not yet published to the extension marketplace. You can easily install it and help us beta-test it with the following steps:
 
 1. Install `@playwright/test` to `@next` via: `npm install -D @playwright/test@next`
