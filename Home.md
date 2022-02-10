@@ -2,7 +2,7 @@
 
 Currently we rewrote the extension, and it's not yet published to the extension marketplace. You can easily install it and help us beta-test it with the following steps:
 
-1. Install `@playwright/test` to `@next` via: `npm install -D @playwright/test@next`
+1. Install `@playwright/test` development builds via: `npm install -D @playwright/test@next`
 1. Install the Visual Studio Code extension, by downloading the latest development build:
 
    - Go to the recent builds [here](https://github.com/microsoft/playwright-vscode/actions?query=event%3Apush+branch%3Amain).
