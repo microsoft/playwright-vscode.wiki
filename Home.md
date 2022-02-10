@@ -9,3 +9,4 @@ Currently we rewrote the extension, and it's not yet published to the extension 
    - Click on the first entry
    - At the bottom of the page you can download it, see here:
    - ![image](https://user-images.githubusercontent.com/17984549/153176937-a29e5614-7fe9-4ce5-9e5e-4f30e2068550.png)
+   - Install it see [here](https://code.visualstudio.com/docs/editor/extension-marketplace#_install-from-a-vsix). It's also possible to just drag'n drop it into the extension panel on the left side of Visual Studio Code.
