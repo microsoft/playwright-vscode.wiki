@@ -1,6 +1,6 @@
 ## Installation (beta version)
 
-Currently we rewrote the extension, and it's not yet published to the extension marketplace. You can easily install it and help us beta-test it with the following steps:
+You can install it and help us beta-test it with the following steps:
 
 1. Install `@playwright/test` development builds via: `npm install -D @playwright/test@next`
 1. Install the Visual Studio Code extension, by downloading the latest development build:
